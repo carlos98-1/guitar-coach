@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Guitar Coach</title>
+  <meta name="theme-color" content="#eef2f6">
+  <meta name="description" content="Learn guitar with an app that listens to you play: tuner, chord books the mic checks off, songs synced to YouTube, games and a daily streak.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Guitar Coach">
+  <meta property="og:title" content="Guitar Coach · Learn guitar with an app that listens">
+  <meta property="og:description" content="Tuner, chord books the mic checks off, songs synced to YouTube, games and a daily streak.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Guitar Coach">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/app.css">
+  <script type="module">import { applyTheme } from './js/theme.js'; applyTheme();</script>
+</head>
+<body>
+  <header class="topbar">
+    <h1 class="brand"><img src="icon.svg" alt="" width="30" height="30"> <span data-i18n="app.name">Guitar Coach</span></h1>
+    <div class="streak" id="streak" data-i18n-title="app.streakTitle" title="Days in a row practising"></div>
+    <button type="button" class="mode gear" id="gear" data-i18n-aria="settings.open" aria-label="Settings" aria-haspopup="dialog" aria-expanded="false"></button>
+  </header>
+
+  <main id="view" class="view"></main>
+
+  <nav class="tabbar" id="tabbar"></nav>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

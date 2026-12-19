@@ -1,0 +1,10 @@
+# Guitar Coach search server. Publish it with: npx wrangler deploy  (see SELF-HOSTING.md)
+name = "guitar-coach-bridge"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+# Per-person limit (by IP) so no one alone uses up the free daily quota (see worker.js).
+[[ratelimits]]
+name = "LIMIT_ALL"      # any request: 60 per minute
+namespace_id = "1801"
+simple = { limit = 60, period = 60 }
